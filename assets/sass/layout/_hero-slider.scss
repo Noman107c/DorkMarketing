@@ -242,7 +242,7 @@
 	}
 
 	.hero-image {
-		@include background-style("../images/slider/hero-image-1.png", center center, 100%, no-repeat, local);
+		@include background-style("../images/hero.svg", center center, 100%, no-repeat, local);
 		width: 600px;
 	    height: 600px;
 	    position: absolute;
@@ -314,7 +314,7 @@
 	}
 
 	.hero-image {
-		@include background-style("../images/slider/hero-image-2.png", center center, 100%, no-repeat, local);
+		@include background-style("../images/hero.svg", center center, 100%, no-repeat, local);
 		width: 600px;
 	    height: 470px;
 	    position: absolute;
