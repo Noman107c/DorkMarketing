@@ -1976,7 +1976,7 @@ img {
   height: 600px;
   position: absolute;
   right: 0;
-  top: 50%;
+  top: 30%;
   -webkit-transform: translateY(-50%);
   -moz-transform: translateY(-50%);
   -o-transform: translateY(-50%);
